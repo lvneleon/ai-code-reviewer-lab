@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add an off-by-default T04C Groq pilot with a single-attempt bound and mocked transport tests.
+
 - Add T04A simulation for consent, privacy, quota, timeout, retry, and response validation without provider calls.
 
 - Add T03 static-only review of synthetic PR diffs with blocking findings and a local check payload.
