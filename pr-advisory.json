@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "mode": "static-only",
+  "repository": "example/synthetic",
+  "number": 1,
+  "headSha": "0123456789abcdef0123456789abcdef01234567",
+  "changedFiles": 1,
+  "diffComplete": true,
+  "files": [
+    {
+      "path": "review-guard.conf",
+      "status": "modified",
+      "patch": "@@ -1 +1 @@\n-audit=on\n+verbose=on\n"
+    }
+  ]
+}
