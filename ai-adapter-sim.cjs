@@ -91,4 +91,4 @@ async function simulateAiReview(input, policyRequest, runtime, mockTransport) {
     : finish("completed", "mock-response-validated", attempts, suggestions);
 }
 
-module.exports = { simulateAiReview };
+module.exports = { simulateAiReview, safeFixture };
