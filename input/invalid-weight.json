@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "alpha",
+      "title": "Valid title",
+      "weight": -1
+    }
+  ]
+}

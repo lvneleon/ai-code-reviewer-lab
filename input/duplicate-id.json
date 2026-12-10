@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "alpha",
+      "title": "First",
+      "weight": 4
+    },
+    {
+      "id": "alpha",
+      "title": "Second",
+      "weight": 5
+    }
+  ]
+}
