@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add T03 static-only review of synthetic PR diffs with blocking findings and a local check payload.
+
 - Add the T02 fail-closed AI policy gate with pinned policy integrity, consent, provider allowlists, and global and per-project stops.
 
 - Add the T01 deterministic benchmark with four versioned synthetic cases.
