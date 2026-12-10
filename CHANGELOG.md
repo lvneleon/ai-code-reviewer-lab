@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add T04A simulation for consent, privacy, quota, timeout, retry, and response validation without provider calls.
+
 - Add T03 static-only review of synthetic PR diffs with blocking findings and a local check payload.
 
 - Add the T02 fail-closed AI policy gate with pinned policy integrity, consent, provider allowlists, and global and per-project stops.
